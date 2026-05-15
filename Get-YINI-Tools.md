@@ -32,6 +32,6 @@ For general information about the YINI format, see:
 
 | Project | Purpose/Description | Repository |
 |--------|---------|------------|
-| Syntax Highlighting | Editor syntax highlighting for YINI files. | https://github.com/YINI-lang/syntax-highlighting |
+| Syntax Highlighting | Editor syntax highlighting grammar for YINI source code. | https://github.com/YINI-lang/syntax-highlighting |
 | YINI Homepage | Official website and documentation portal. | https://github.com/YINI-lang/yini-homepage |
 | YINI Demo Apps | Example projects demonstrating YINI usage. | https://github.com/YINI-lang/yini-demo-apps |
