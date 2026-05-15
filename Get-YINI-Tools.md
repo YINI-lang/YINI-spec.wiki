@@ -13,6 +13,7 @@ For general information about the YINI format, see:
 
 | Project | Language / Platform | Repository | Package / Distribution | Description |
 |--------|-------------------|-----------|-----------------------|-------------|
+| YINI Parser | Python | https://github.com/YINI-lang/yini-parser-python | https://pypi.org/project/yini-parser/ | Python parser implementation for YINI. |
 | YINI Parser | TypeScript / Node.js | https://github.com/YINI-lang/yini-parser-typescript | https://www.npmjs.com/package/yini-parser | Reference YINI parser implementation. |
 | YINI CLI | TypeScript / Node.js | https://github.com/YINI-lang/yini-cli | https://www.npmjs.com/package/yini-cli | Command-line interface for working with YINI files. |
 
