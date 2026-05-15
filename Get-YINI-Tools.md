@@ -5,7 +5,7 @@ This page lists available YINI parsers, tools, and related implementations acros
 For general information about the YINI format, see:
 - 📘 **Specification:** https://github.com/YINI-lang/YINI-spec
 - 🌐 **Project Website:** https://yini-lang.org
-- 🐙 **YINI on GitHub:** https://github.com/YINI-lang
+- 🐙 **YINI-lang project:** https://github.com/YINI-lang
 
 ---
 
